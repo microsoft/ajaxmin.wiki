@@ -47,7 +47,7 @@ It is a frequently-reported “issue” that extended characters (non-ASCII) som
 ## More Information:
 * [Command-Line Switches]()
 * [XML File Formats]()
-* JavaScript [Source Map]() file formats
+* JavaScript [Source Map](wiki/Source-Maps) file formats
 * Using [AjaxMin.DLL]() in your own code
 * Using [AjaxMinTask.DLL]() in your Visual Studio Project
 * Using the [AjaxMin Manifest Task]() in your Visual Studio Project
