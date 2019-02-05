@@ -63,8 +63,8 @@ It is a frequently-reported “issue” that extended characters (non-ASCII) som
 * [Problems with Evals](Problems-With-Evals)
 * [Conditional Compilation Comments](Conditional-Compilation)
 * Using [Encoder Fallbacks](Encoder-Fallbacks) to write code minified via the AjaxMin.DLL.
-* [CSS3 Support](CSS3 Support) in AjaxMin
-* [EcmaScript 6 Support](ECMAScript 6 Supported Syntax) in AjaxMin 5.x
+* [CSS3 Support](CSS3-Support) in AjaxMin
+* [EcmaScript 6 Support](ECMAScript-6-Supported-Syntax) in AjaxMin 5.x
 * [Migrating from v4.x to v5.0](Migrating-v4-to-v5)
 * How do I add [custom AST nodes?](New-Node)
   
