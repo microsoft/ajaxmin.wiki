@@ -46,27 +46,27 @@ ajaxmin sourcefile.js –out outputfile.js <b>-line:200</b>
   
 ## Text Encoding
   
-It is a frequently-reported “issue” that extended characters (non-ASCII) sometimes get “mangled” in the AjaxMin output. This is not an issue with AjaxMin, but rather a mismatch in [text encodings]() between build processes and/or the server. Please see this FAQ entry on text encoding for more information. AjaxMin outputs UTF-8 with no BOM by default, which requires no explicit escaping of any UNICODE source character. If there is a mismatch anywhere in your system, it may be prudent to change to the ASCII encoding output via the –enc:out switch.
+It is a frequently-reported “issue” that extended characters (non-ASCII) sometimes get “mangled” in the AjaxMin output. This is not an issue with AjaxMin, but rather a mismatch in [text encodings](Text-Encoding) between build processes and/or the server. Please see this FAQ entry on text encoding for more information. AjaxMin outputs UTF-8 with no BOM by default, which requires no explicit escaping of any UNICODE source character. If there is a mismatch anywhere in your system, it may be prudent to change to the ASCII encoding output via the –enc:out switch.
   
 ## More Information:
-* [Command-Line Switches]()
-* [XML File Formats]()
-* JavaScript [Source Map](wiki/Source-Maps) file formats
-* Using [AjaxMin.DLL]() in your own code
-* Using [AjaxMinTask.DLL]() in your Visual Studio Project
-* Using the [AjaxMin Manifest Task]() in your Visual Studio Project
-* [Preprocessor-style comments]()
-* JavaScript [Localization]() via .RESX or .RESOURCES file
-* CSS [Localization]() via .RESX or .RESOURCES file
-* [CSS Color Names]()
-* [Why do I get a build error when I try to build the sources on my machine?]()
-* [Problems with Evals]()
-* [Conditional Compilation Comments]()
-* Using [Encoder Fallbacks]() to write code minified via the AjaxMin.DLL.
-* [CSS3 Support]() in AjaxMin
-* [EcmaScript 6 Support]() in AjaxMin 5.x
-* [Migrating from v4.x to v5.0]()
-* How do I add [custom AST nodes?]()
+* [Command-Line Switches](Command-Line-Switches)
+* [XML File Formats](XML-File-Formats)
+* JavaScript [Source Map](Source-Maps) file formats
+* Using [AjaxMin.DLL](AjaxMin-DLL) in your own code
+* Using [AjaxMinTask.DLL](AjaxMinTask) in your Visual Studio Project
+* Using the [AjaxMin Manifest Task](ManifestTask) in your Visual Studio Project
+* [Preprocessor-style comments](Preprocessor)
+* JavaScript [Localization](Localization) via .RESX or .RESOURCES file
+* CSS [Localization](CSS-Localization) via .RESX or .RESOURCES file
+* [CSS Color Names](CSS-Colors)
+* [Why do I get a build error when I try to build the sources on my machine?](Build-Error)
+* [Problems with Evals](Problems-With-Evals)
+* [Conditional Compilation Comments](Conditional-Compilation)
+* Using [Encoder Fallbacks](Encoder-Fallbacks) to write code minified via the AjaxMin.DLL.
+* [CSS3 Support](CSS3 Support) in AjaxMin
+* [EcmaScript 6 Support](ECMAScript 6 Supported Syntax) in AjaxMin 5.x
+* [Migrating from v4.x to v5.0](Migrating-v4-to-v5)
+* How do I add [custom AST nodes?](New-Node)
   
   
 After running the MSI, the installed files will be:
