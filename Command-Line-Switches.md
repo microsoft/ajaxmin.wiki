@@ -3,7 +3,7 @@ Ajax Minifier will minify either JavaScript or CSS stylesheets. There are common
 ## Overall Syntax:
 ```console
 ajaxminifier[.exe] [([-JS[:JSTYP]] [JSOPTS])|([-CSS[:CSSTYP]] [CSSOPTS])] 
-            OPTS* ((IFILE* [-out OFILE] [-map MFILE])| (-xml XFILE [-out ODIR]))
+                   OPTS* ((IFILE* [-out OFILE] [-map MFILE])| (-xml XFILE [-out ODIR]))
 ```
   
 ## Usage Syntax:
