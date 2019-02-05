@@ -1,3 +1,7 @@
+## Under Construction
+**Note:**  Wiki documents are being recovered and converted, and this process will take some time.  If you have a particular document need open an Issue and we will prioritize that page.
+  
+
 ## Getting Started
 Using Microsoft Ajax Minifier is easy: simply specify one or more input source files on the command line, and the minified output will be sent to the STDOUT stream:
 ```
